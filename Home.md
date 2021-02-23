@@ -115,6 +115,7 @@ If you have any configuration errors, the proxy will have crashed, and you will 
 
 At this stage, you should have a working prime node connected to a working proxy instance.  From here, I would recommend **taking a snapshot** of your prime node, and then creating a template from your prime node snapshot with the exo.exe command line tool:
 
+```cmd
 exo vm template register pawcloud-primenode ^
     --from-snapshot [get this guid from the instance manager Snapshot page] ^
     --description "PawCloud-XMR Mining Node" ^
@@ -122,6 +123,7 @@ exo vm template register pawcloud-primenode ^
     --username ubuntu ^
     --boot-mode uefi ^
     --disable-ssh-key
+```
 
 You can now use your template to spawn more nodes in an **instance pool**!  These nodes will auto-connect to the proxy and start mining through the proxy!  Move to the instance pool tab to create a new pool.  Ensure that it is on the **Private Network** we configured and **DO NOT** select an Ubuntu Base image, you will move to the grey person on the right, and select ``pawcloud-primenode`` user template for your instance pool.  See?  Isn't that convenient.
 
