@@ -1,12 +1,23 @@
 Welcome to the pawcloud-xmr wiki!
 
-Here you can learn just a little bit about this project.  I'm sorry, when I have time to sit down and become a blogger, you'll get more!
+Here you can learn just a little bit about this project with this **Quick (-er than normal) Start Guide**.  
 
 # What is PawCloud?
 
 PawCloud is a toolchain designed for exoscale that will allow you to easily mine monero (XMR, rx/0 currently) using the platform.  More CPU coins may be supported in the future, but monero is the most profitable way for now.
 
 To get started, move on over to exoscale and create an account.  Verification takes a while.  When complete, you will be able to warm up a few pawcloud instances.  Before you do so, there are some perliminary steps.
+
+# Is pawcloud profitable?
+
+On 8 instances with 8 vCPUs pawcloud mines approximately 0.05 xmr per day at a rate of 36-50 kh/s or $19.48 USD at the time of writing.
+It costs **$0.19** an hour on **x19 2 vCPU nodes** to run your proxy + your instance pool which is another $0.035  which is **$0.22 an hour**
+We'll go ahead and multiply that by 24 to get **$5.28 a day in exoscale costs**
+Subtract the exoscale costs of **$5.28 a day** from the mining profits of **19.48 USD a day** and you get **$14.20 a day in profits**
+Multiply this by 30 to get your **profits per month** which is **__$426.00__**.
+If you want to know how much you're going to refill your exoscale account with, the figure is in **CTF** or CryptoDask, we'll convert that from **USD** of **$0.22** an hour to a weekly figure.  Billing weekly is easy to manage...  So that's **$5.28 a day** from earlier multiplied by 7 or **$36.96 a week in USD** lets do our reading-writing-rithmatic and google up the current exchange rate for CTF which is: 0.64103 to 1 USD.  Multiply **$36.96 a week** by 0.64103 and you get $23.3228688 or somewhere around **25 CTF / $37 bucks a week to run PawCloud.**
+
+Profitable?  **YES!**
 
 ## 0. Download the release package and make changes
 
