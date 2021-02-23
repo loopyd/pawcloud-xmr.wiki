@@ -27,7 +27,8 @@ To get started, move on over to exoscale and create an account.  Verification ta
 - Lets do our reading-writing-arithmetic and google up the current exchange rate for CTF which is: 0.64103 to 1 USD.  Multiply **$36.96 a week** by 0.64103 and you get 23.3228688 CTF or somewhere around:
 
 **25 CTF / $37 bucks a week to run PawCloud!**
-__**At a profit of $426.00 a month**__
+
+__At a profit of $426.00 a month__
 
 Profitable?  **YES!**
 
