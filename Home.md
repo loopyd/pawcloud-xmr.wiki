@@ -20,17 +20,13 @@ Pawcloud needs its own private network on 10.0.0.1/24 to function correctly, whi
 
 You should use the following configuration:
 
-+---+---+
+| Name | Setting |
+| -- | -- |
 | **Hostname** | pawcloud-proxy |
-+---+---+
 | **OS** | Ubuntu 20.04 LTS |
-+---+---+
 | **Instance Type** | Small  2 vCPU |
-+---+---+
 | **Memory** | GB 2 x 2198 MHz |
-+---+---+
 | **Disk** | 10 GB |
-+---+---+
 
 Paste the contents of ``config_proxy.yaml`` into the **UserData** field.  Verify that all of the information is correct, and then spawn the instance.
 
@@ -61,17 +57,13 @@ You should see that the proxy has been accepting some blocks, and that there are
 
 What is the **Prime Node**?  The prime node is the main image that contains a node that connects to the pawcloud-xmr-proxy head node.  There can be any number of these nodes, up until your quota limit.  On a standard account, you can have many of these. I would recommend for price reasons a 8 vCPU node for your miner node.  You can use the following to start with:
 
-+---+---+
+| Name | Setting |
+| -- | -- |
 | **Hostname** | pawcloud-node |
-+---+---+
 | **OS** | Ubuntu 20.04 LTS |
-+---+---+
 | **Instance Type** | CPU Large 16 vCPU |
-+---+---+
 | **Memory** | 16 x 2198 MHz |
-+---+---+
 | **Disk** | 10 GB |
-+---+---+
 
 Using this offering takes $0.19 an hour, you should not go above $0.30 an hour offerings or else this is no longer profitable.  This is why we no longer use AWS or Azure to mine, they are too expensive and make it an unprofitable process, and no longer splendid.
 
